@@ -19,9 +19,9 @@ A full-stack web application for tracking income, expenses, account balance, and
 
 ## Screenshot
 
-![Home Page](screenshots/home.png)
-![sing Page](screenshots/image.png)
-![Das Page](screenshots/DhasBord.png)
+![Home Page](home.png)
+![sing Page](image.png)
+![Das Page](DhasBord.png)
 
 ## Author
 
